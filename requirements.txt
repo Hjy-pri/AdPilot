@@ -1,0 +1,7 @@
+# 项目所需的 Python 依赖库
+
+# Web 后端框架：处理网页请求及业务逻辑
+Flask
+
+# Web 应用服务器：在云服务器上运行 Flask
+gunicorn
